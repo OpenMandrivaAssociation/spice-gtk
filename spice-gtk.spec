@@ -57,7 +57,7 @@ BuildRequires:	gettext-devel
 BuildRequires:	intltool
 BuildRequires:	vala-tools
 BuildRequires:	pkgconfig(vapigen)
-BuildRequires:	gtk-doc
+BuildRequires:	gi-docgen
 BuildRequires:	vala
 BuildRequires:	usbutils
 BuildRequires:	pkgconfig(libsoup-3.0)
@@ -183,7 +183,8 @@ rm -rf %{buildroot}%{_datadir}/pkgconfig/spice-protocol.pc
 %{_libdir}/girepository-1.0/SpiceClientGtk-%{gtkapi3}.typelib
 
 %files -n %{develname}
-%doc %{_datadir}/gtk-doc/html/spice-gtk
+%{_docdir}/SpiceClientGLib-%{glibapi}
+%{_docdir}/SpiceClientGtk-%{gtkapi3}
 %{_includedir}/spice-client-glib-2.0
 %{_includedir}/spice-client-gtk-%{gtkapi3}/
 %{_libdir}/libspice-client-glib-2.0.so
